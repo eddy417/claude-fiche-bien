@@ -1,6 +1,6 @@
 ---
 name: fiche-bien
-description: Fait la fiche synthétique d'un bien pour {{PRENOM}} à partir de ses documents (diagnostics, PV d'AG, charges, taxe foncière, annonce). À utiliser pour « fais la fiche du… » ou « fiche bien ».
+description: Fait la fiche synthétique d’un bien pour {{PRENOM}} à partir de ses documents (diagnostics, PV d’AG, charges, annonce). À utiliser pour « fiche bien ».
 ---
 
 # Fiche bien de {{PRENOM}}
