@@ -63,14 +63,14 @@ Après la dernière question, fais-lui un récapitulatif en liste courte et dema
 
 Demande-lui : « Sur quel bien on teste ? Donnez-moi l'adresse, ou déposez ses documents ici. » Conseille un appartement en copropriété avec un PV d'AG : c'est là que la fiche fait gagner le plus de temps.
 
-Suis les instructions de son skill et montre-lui la fiche. Demande-lui ce qu'il veut changer : rubriques, longueur, ton. Corrige le skill si besoin, refais l'archive et donne-lui la nouvelle version à importer (elle remplace l'ancienne).
+Suis les instructions de son skill et montre-lui la fiche. Demande-lui ce qu'il veut changer : rubriques, longueur, ton. Corrige le skill si besoin : enregistre la mise à jour directement si ton outil le permet (bouton « Enregistrer » ou « Mettre à jour le skill ») ; sinon refais l'archive et donne-lui la nouvelle version à importer (elle remplace l'ancienne). Demande-lui ensuite de vérifier dans **Personnaliser → Skills** que la nouvelle version est bien là.
 
 ## Étape 5 : conclure
 
 Termine par un message court :
 - pour faire une fiche : « fais la fiche du [adresse] », ou déposer les documents et écrire « fiche bien » ;
 - relire toujours la fiche avant de la donner : Claude signale ce qu'il n'a pas trouvé, mais il peut mal lire un document scanné ;
-- pour modifier : « ajoute une rubrique école et transports à ma fiche bien », « fais des fiches plus courtes ».
+- pour modifier : **Personnaliser → Skills**, menu **⋯** à côté de « fiche-bien », puis **Modifier avec Claude**, et dire ce qu'il faut changer (« ajoute une rubrique écoles et transports », « fais des fiches plus courtes »). On peut aussi le demander dans une conversation : Claude propose la mise à jour avec un bouton à cliquer.
 
 ## Règles
 

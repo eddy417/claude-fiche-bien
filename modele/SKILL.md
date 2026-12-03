@@ -95,3 +95,5 @@ Ensuite, montre à {{PRENOM}} un résumé de 5 lignes : les chiffres clés, les 
 
 
 Si {{PRENOM}} demande un changement (« ajoute une rubrique écoles », « fiches plus courtes »), modifie ce skill.
+
+Pour enregistrer le changement : mets à jour ce skill directement si ton outil le permet (bouton « Enregistrer » ou « Mettre à jour le skill »). Sinon, donne à {{PRENOM}} la nouvelle version (archive `.zip`) à importer, et rappelle-lui le plus simple pour la prochaine fois : **Personnaliser → Skills → ⋯ → Modifier avec Claude**.

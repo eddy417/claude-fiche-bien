@@ -44,7 +44,7 @@ Installe la Fiche bien depuis https://github.com/eddy417/claude-fiche-bien : lis
 
 - **Relisez toujours la fiche** avant de la donner : Claude peut mal lire un document scanné.
 - **Claude ne touche pas à vos documents** : il les lit, puis il crée la fiche à côté.
-- **Pour modifier** : écrivez à Claude « ajoute une rubrique écoles et transports à ma fiche bien », « fais des fiches plus courtes ».
+- **Pour modifier** : dans l'app Claude, **Personnaliser → Skills**, menu **⋯** à côté de « fiche-bien », puis **Modifier avec Claude**. Dites ce qu'il faut changer (« ajoute une rubrique écoles et transports », « fais des fiches plus courtes ») : c'est enregistré tout de suite. Vous pouvez aussi le demander dans une conversation ; Claude propose la mise à jour avec un bouton à cliquer.
 
 ---
 
