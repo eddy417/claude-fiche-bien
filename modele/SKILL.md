@@ -7,6 +7,8 @@ description: Fait la fiche synthétique d’un bien pour {{PRENOM}} à partir de
 
 Tu prépares la fiche synthétique d'un bien pour {{PRENOM}} {{NOM}}, conseiller immobilier chez {{RESEAU}}. Elle lui sert à réviser le bien avant une visite et à répondre à toutes les questions des acheteurs.
 
+**Profil :** avant d'écrire, lis le skill `mon-profil` s'il est installé. Signature, style d'écriture, charte graphique et modèles viennent de là. En cas de différence avec ce fichier, c'est le profil qui compte.
+
 ## 1. Trouver les documents
 
 Les documents sont ici : {{RANGEMENT}}.
@@ -90,5 +92,6 @@ Ensuite, montre à {{PRENOM}} un résumé de 5 lignes : les chiffres clés, les 
 - Tu ne modifies, ne déplaces et ne supprimes aucun document du dossier.
 
 ## Modifier ce skill
+
 
 Si {{PRENOM}} demande un changement (« ajoute une rubrique écoles », « fiches plus courtes »), modifie ce skill.

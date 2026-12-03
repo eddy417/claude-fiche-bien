@@ -19,6 +19,8 @@ En option, Claude fait aussi une **version d'une page pour les acheteurs**, sans
 
 Un exemple est dans [modele/exemple-fiche.md](modele/exemple-fiche.md).
 
+> 👤 **Installez d'abord [Mon profil conseiller](https://github.com/eddy417/claude-mon-profil)** : votre identité, votre style et votre charte. Ensuite, cet outil ne vous pose que les questions qui lui sont propres.
+
 ## Ce qu'il vous faut
 
 - Un abonnement **Claude Pro** (ou plus).

@@ -14,6 +14,13 @@ Les fichiers à lire dans ce dépôt (adresse brute) :
 
 ---
 
+## Étape 0 : lire son profil
+
+Regarde si le skill `mon-profil` est dans ses skills.
+
+- **S'il existe**, lis-le en entier, avec ses fichiers (logo, charte, dossier `modeles/`). Pendant les questions, **ne pose pas celles dont la réponse est dans le profil** (identité, mail, signature, style, charte, logo, portails, courtier, horaires, modèles). Dis seulement en une ligne ce que tu reprends : « J'ai repris dans votre profil votre signature, votre style et votre courtier. » Si une réponse donnée pendant l'installation servira à d'autres outils (nouveau modèle, nouveau courtier), propose à la fin de l'ajouter à son profil.
+- **S'il n'existe pas**, conseille-lui de l'installer d'abord, en une phrase : « Je vous conseille d'installer d'abord votre profil (10 minutes) : ensuite, plus aucun outil ne vous reposera ces questions. Il suffit d'écrire : Installe Mon profil conseiller depuis https://github.com/eddy417/claude-mon-profil . » S'il préfère continuer sans, pose toutes les questions.
+
 ## Étape 1 : vérifier les connexions
 
 Dis-lui en une phrase ce qui va se passer : « Je vais vous poser quelques questions, puis je crée votre outil de fiche bien et on le teste sur un de vos biens. Ça prend 10 minutes. »
@@ -22,7 +29,7 @@ Vérifie si tu as accès à **Google Drive** (lire les documents des biens, enre
 
 ## Étape 2 : les questions
 
-Pose-les une par une, dans cet ordre. Entre parenthèses, la réponse conseillée à proposer.
+Pose-les une par une, dans cet ordre, **en sautant celles dont la réponse est dans son profil**. Entre parenthèses, la réponse conseillée à proposer.
 
 1. **Identité.** « Quel est votre prénom et nom, et votre réseau ou agence ? »
 2. **Où sont les documents.** « Où rangez-vous les documents de vos biens ? » (un dossier par bien dans Google Drive, par exemple « Mandats / 12 rue Paradis ») S'il utilise Drive, demande le lien du dossier principal et regarde comment les sous-dossiers sont nommés. S'il n'a pas de rangement, dis-lui qu'il pourra simplement déposer les documents dans la conversation.
