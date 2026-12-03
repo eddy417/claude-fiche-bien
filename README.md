@@ -13,6 +13,8 @@ Vous écrivez **« fais la fiche du 12 rue Paradis »** et Claude lit tous les d
 
 Chaque chiffre indique le document d'où il vient. Ce qui n'est pas dans les documents est marqué « non trouvé » : rien n'est inventé.
 
+🎨 La fiche reprend **votre modèle** et **votre charte graphique** (logo, couleurs, police) : envoyez-les à Claude pendant l'installation.
+
 En option, Claude fait aussi une **version d'une page pour les acheteurs**, sans les points sensibles.
 
 Un exemple est dans [modele/exemple-fiche.md](modele/exemple-fiche.md).
@@ -32,7 +34,7 @@ Un exemple est dans [modele/exemple-fiche.md](modele/exemple-fiche.md).
 Installe la Fiche bien depuis https://github.com/eddy417/claude-fiche-bien : lis le fichier https://raw.githubusercontent.com/eddy417/claude-fiche-bien/main/INSTALL.md et suis ses étapes.
 ```
 
-3. Répondez aux questions de Claude, une par une : où sont vos documents, une fiche qui vous plaît, version acheteur ou non…
+3. Répondez aux questions de Claude, une par une : où sont vos documents, votre modèle de fiche, votre charte graphique, version acheteur ou non…
 4. Claude crée votre skill personnel. Enregistrez-le en un clic, comme il vous l'explique.
 5. Claude fait une première fiche sur un de vos biens, pour tester.
 
