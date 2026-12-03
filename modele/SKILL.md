@@ -49,7 +49,6 @@ Ce qui peut faire peur à un acheteur ou bloquer la vente : DPE F ou G, gros tra
 Les documents qu'il faudrait encore demander au vendeur ou au syndic (DPE absent, PV d'AG manquant, pré-état daté…).
 
 Rubriques à ajouter : {{RUBRIQUES_EN_PLUS}}. Rubriques à retirer : {{RUBRIQUES_EN_MOINS}}.
-Style à suivre : {{EXEMPLE_FICHE}}.
 
 <!-- SI_VERSION_ACHETEUR -->
 ## 3. Écrire la version acheteur
@@ -57,11 +56,23 @@ Style à suivre : {{EXEMPLE_FICHE}}.
 1 page, à donner ou à envoyer aux acheteurs. Garde seulement : la carte d'identité (sans la référence ni le type de mandat), les points forts, l'énergie et les diagnostics en résumé, la copropriété en résumé, les coûts par mois. Pas de points de vigilance, pas de questions-réponses, pas de pièces manquantes, aucune information sur le vendeur.
 
 Ton factuel et accueillant. En bas : {{PRENOM}} {{NOM}} – {{RESEAU}} – {{TEL}} – {{EMAIL}}.
+<!-- FIN_SI -->
 
-<!-- SI_LOGO -->
-Mets le logo (fichier `logo.png` de ce skill) en haut, et utilise ces couleurs pour les titres : {{COULEURS}}.
+## Mise en page
+
+<!-- SI_MODELE -->
+**Modèle de {{PRENOM}}** : le fichier `{{FICHIER_MODELE}}` de ce skill est une fiche qu'il aime. Reprends sa mise en page, l'ordre de ses rubriques, sa longueur et son ton. Les rubriques ci-dessus qui n'y sont pas vont à la fin.
 <!-- FIN_SI -->
+
+<!-- SI_CHARTE -->
+**Charte graphique de {{PRENOM}}**, pour {{CHARTE_POUR}} :
+- logo : le fichier `{{FICHIER_LOGO}}` de ce skill, en haut à gauche ;
+- couleurs : {{COULEURS}} (la première pour les titres, la deuxième pour les encadrés) ;
+- police : {{POLICE}} ;
+- autres consignes : {{CHARTE_AUTRES}}.
 <!-- FIN_SI -->
+
+Sans modèle ni charte : mise en page sobre, titres en gras et en majuscules, une seule couleur.
 
 ## 4. Enregistrer
 

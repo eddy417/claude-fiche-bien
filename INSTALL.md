@@ -26,10 +26,10 @@ Pose-les une par une, dans cet ordre. Entre parenthèses, la réponse conseillé
 
 1. **Identité.** « Quel est votre prénom et nom, et votre réseau ou agence ? »
 2. **Où sont les documents.** « Où rangez-vous les documents de vos biens ? » (un dossier par bien dans Google Drive, par exemple « Mandats / 12 rue Paradis ») S'il utilise Drive, demande le lien du dossier principal et regarde comment les sous-dossiers sont nommés. S'il n'a pas de rangement, dis-lui qu'il pourra simplement déposer les documents dans la conversation.
-3. **Un exemple qu'il aime.** « Avez-vous une fiche de bien qui vous plaît, la vôtre ou celle d'un collègue ? Déposez-la ici. » Sinon, montre-lui en résumé les rubriques de l'exemple (adresse plus haut) et demande s'il veut en ajouter ou en retirer.
+3. **Son modèle de fiche.** « Avez-vous un modèle de fiche bien que vous aimez, le vôtre, celui de votre réseau ou d'un collègue ? Envoyez-le-moi ici (PDF, Word, photo ou capture d'écran) : je reprendrai sa mise en page et ses rubriques. » (oui, c'est le mieux) S'il n'en a pas, montre-lui en résumé les rubriques de l'exemple (adresse plus haut) et demande s'il veut en ajouter ou en retirer.
 4. **Une ou deux versions.** « Voulez-vous seulement une fiche pour vous, ou aussi une version propre à donner aux acheteurs ? » (les deux) La fiche pour lui contient les points de vigilance et les réponses aux questions difficiles. La version acheteur ne garde que les informations factuelles et les points forts.
 5. **Format.** « Sous quelle forme voulez-vous la fiche ? » (un Google Doc rangé dans le dossier du bien s'il utilise Drive ; sinon un PDF à télécharger)
-6. **Couleurs et logo.** « Voulez-vous votre logo ou les couleurs de votre réseau sur la version acheteur ? » (non pour commencer) Si oui, demande-lui de déposer le logo et note les couleurs.
+6. **Sa charte graphique.** « Avez-vous une charte graphique : votre logo, vos couleurs, votre police ? Envoyez-moi votre logo et, si vous l'avez, le document de votre charte (ou celle de votre réseau). » (oui, c'est ce qui rend la fiche pro) S'il n'a pas de document, demande-lui ses couleurs (ou lis-les sur son logo) et sa police si elle est connue. Demande enfin si la charte s'applique aux deux versions ou seulement à la version acheteur (les deux).
 7. **Ses coordonnées pour la version acheteur.** « Quel téléphone et quel mail mettre en bas de la version acheteur ? »
 
 Après la dernière question, fais-lui un récapitulatif en liste courte et demande : « C'est bon pour vous ? » Corrige ce qu'il veut.
@@ -41,10 +41,11 @@ Après la dernière question, fais-lui un récapitulatif en liste courte et dema
    - `{{RANGEMENT}}` : où trouver les documents (lien du dossier Drive et façon dont les dossiers sont nommés), ou « les documents déposés dans la conversation » ;
    - `{{RUBRIQUES_EN_PLUS}}` : les rubriques qu'il a ajoutées, ou « aucune » ;
    - `{{RUBRIQUES_EN_MOINS}}` : celles qu'il a retirées, ou « aucune » ;
-   - `{{EXEMPLE_FICHE}}` : s'il a déposé une fiche qu'il aime, décris en quelques lignes son style (ordre, ton, longueur, mise en page) ; sinon « suivre la structure ci-dessus ».
+   - `{{FICHIER_MODELE}}` : le nom du fichier modèle qu'il a envoyé, copié dans le dossier du skill (par exemple `modele-fiche.pdf`) ;
+   - `{{FICHIER_LOGO}}`, `{{COULEURS}}` (codes couleur, par exemple #1A3C6E), `{{POLICE}}`, `{{CHARTE_AUTRES}}` (autres consignes de sa charte, ou « aucune ») et `{{CHARTE_POUR}}` (« les deux versions » ou « la version acheteur ») : tirés de sa charte ou de ses réponses ; « non précisé » pour ce qui manque ;
 
-   Pour chaque bloc entre `<!-- SI_... -->` et `<!-- FIN_SI -->` : s'il a dit oui, garde le contenu et retire seulement les deux balises ; s'il a dit non, retire tout le bloc. Garde `SI_DRIVE` s'il range ses biens dans Drive, `SI_VERSION_ACHETEUR` s'il veut la version acheteur, `SI_LOGO` s'il a donné un logo ou des couleurs. Vérifie qu'il ne reste aucun `{{` ni `<!--` dans le fichier, et que la ligne `description` fait moins de 200 caractères.
-3. Crée le dossier `fiche-bien/` avec ce `SKILL.md` à l'intérieur. S'il a déposé un logo, mets-le dans `fiche-bien/logo.png`.
+   Pour chaque bloc entre `<!-- SI_... -->` et `<!-- FIN_SI -->` : s'il a dit oui, garde le contenu et retire seulement les deux balises ; s'il a dit non, retire tout le bloc. Garde `SI_DRIVE` s'il range ses biens dans Drive, `SI_VERSION_ACHETEUR` s'il veut la version acheteur, `SI_MODELE` s'il a envoyé un modèle, `SI_CHARTE` s'il a donné une charte, un logo ou des couleurs. Vérifie qu'il ne reste aucun `{{` ni `<!--` dans le fichier, et que la ligne `description` fait moins de 200 caractères.
+3. Crée le dossier `fiche-bien/` avec ce `SKILL.md` à l'intérieur. Copie aussi dedans son modèle de fiche (par exemple `modele-fiche.pdf`) et son logo (par exemple `logo.png`) s'il les a envoyés, pour que le skill les retrouve à chaque fiche.
 4. Fais-en une archive `fiche-bien.zip` dont le dossier `fiche-bien/` est le premier niveau. Si ton outil propose le format `.skill`, utilise-le.
 5. Présente-lui le fichier et explique comment l'enregistrer :
    - s'il voit un bouton **« Enregistrer le skill »** ou **« Copier dans vos skills »**, il clique dessus ;
